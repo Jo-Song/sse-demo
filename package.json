@@ -1,0 +1,12 @@
+{
+  "name": "sse-demo",
+  "version": "1.0.0",
+  "description": "Server-Sent Events demo with Express + React",
+  "scripts": {
+    "install:all": "yarn --cwd server install && yarn --cwd client install",
+    "dev:server": "yarn --cwd server dev",
+    "dev:client": "yarn --cwd client dev",
+    "start:server": "yarn --cwd server start"
+  },
+  "private": true
+}
